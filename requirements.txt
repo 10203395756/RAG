@@ -1,0 +1,30 @@
+# === 核心链路 ===
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-core>=0.2.0
+langchain-text-splitters>=0.2.0
+langchain-chroma>=0.1.0
+chromadb>=0.5.0
+
+# === 混合检索（BM25 + 中文分词）===
+jieba>=0.42.1
+rank-bm25>=0.2.2
+
+# === Web 服务 ===
+fastapi>=0.110.0
+uvicorn>=0.29.0
+pydantic>=2.0.0
+python-multipart>=0.0.9
+
+# === 文档解析 ===
+markdown-it-py>=3.0.0
+
+# === 会话缓存（可选，未安装时自动降级为内存缓存）===
+redis>=5.0.0
+
+# === 其他 ===
+requests>=2.31.0
+
+# === 切换到真实模型时按需安装（Mock 模式下不需要）===
+# langchain-openai>=0.1.0        # 真实 LLM / Embedding
+# sentence-transformers>=2.7.0   # 真实 BGE-Reranker
